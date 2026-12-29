@@ -1,4 +1,4 @@
-# ai-demand-estimator-
+
 # AI question demand estimator
 
 Estimates the relative demand in India for questions people may ask AI platforms.
