@@ -3,7 +3,7 @@
 
 Estimates the relative demand in India for questions people may ask AI platforms.
 
-Live app: https://9dnct7zfougummf2tr9qbw.streamlit.app/
+Live app:  https://9dnct7zfougummf2tr9qbw.streamlit.app/
 
 Run locally:
 
